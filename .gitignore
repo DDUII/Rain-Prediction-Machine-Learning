@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.key
+*.pem
+*.pfx
+
+# Python and Jupyter
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset
+*.csv
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
